@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOCALSTORAGE</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Añadimos type="module" para poder usar import/export -->
+    <script type="module" src="3.app-conDelegacion.js"></script>
+  </head>
+  <body>
+    <div class="main-container">
+      <h1 class="titulo">Local Storage</h1>
+      <form id="formulario" class="formulario">
+        <label for="tweet">Tweet:</label>
+        <textarea id="tweet" class="textarea u-full-width"></textarea>
+        <div class="botones">
+          <input type="submit" class="btn btn--submit" value="Agregar" />
+          <input type="reset" class="btn btn--reset" value="Resetear" />
+        </div>
+      </form>
+      <div class="tweets-container">
+        <h2 class="tweets-titulo">Mis Tweets</h2>
+        <ul id="lista-tweets" class="lista-tweets"></ul>
+      </div>
+    </div>
+    <script src="3.app-conDelegacion.js"></script>
+  </body>
+</html>
